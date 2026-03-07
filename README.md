@@ -1,4 +1,4 @@
-<h1 align="center">🔐 Secure Password Manager (Python)</h1>
+<h1 align="center"> Secure Password Manager (Python)</h1>
 
 <p align="center">
   An educational password manager built in Python to demonstrate core
@@ -8,7 +8,7 @@
 
 <hr>
 
-<h2>📌 Project Overview</h2>
+<h2> Project Overview</h2>
 
 <p>
 This project was developed as part of a cybersecurity internship to demonstrate
@@ -23,7 +23,7 @@ All sensitive data is encrypted, and no passwords are ever stored in plain text.
 
 <hr>
 
-<h2>🛡️ Security Concepts Demonstrated</h2>
+<h2> Security Concepts Demonstrated</h2>
 
 <ul>
   <li>Symmetric Encryption (AES via Fernet)</li>
@@ -36,7 +36,7 @@ All sensitive data is encrypted, and no passwords are ever stored in plain text.
 
 <hr>
 
-<h2>⚙️ Technologies Used</h2>
+<h2> Technologies Used</h2>
 
 <ul>
   <li>Python 3</li>
@@ -47,7 +47,7 @@ All sensitive data is encrypted, and no passwords are ever stored in plain text.
 
 <hr>
 
-<h2>🚀 How to Run the Program (Kali Linux)</h2>
+<h2> How to Run the Program (Kali Linux)</h2>
 
 <ol>
   <li>Clone the repository</li>
@@ -76,7 +76,7 @@ python3 password_manager.py
 
 <hr>
 
-<h2>🧪 Program Features</h2>
+<h2> Program Features</h2>
 
 <ul>
   <li>Create a master password on first run</li>
@@ -88,7 +88,7 @@ python3 password_manager.py
 
 <hr>
 
-<h2>📸 Screenshots</h2>
+<h2> Screenshots</h2>
 
 <p><strong>Running the Password Manager</strong></p>
 <img src="screenshots/run.png" alt="Running the password manager" width="600">
@@ -101,7 +101,7 @@ python3 password_manager.py
 
 <hr>
 
-<h2>⚠️ Security Notice</h2>
+<h2> Security Notice</h2>
 
 <p>
 This project is intended for <strong>educational purposes only</strong>.
@@ -111,7 +111,7 @@ production-grade password managers.
 
 <hr>
 
-<h2>👨‍💻 Author</h2>
+<h2> Author</h2>
 
 <p>
 <strong>Katlego Motsoaledi</strong><br>
