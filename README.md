@@ -121,7 +121,7 @@ Python & Linux Security Enthusiast
 
 <hr>
 
-<h2>📜 License</h2>
+<h2> License</h2>
 
 <p>
 This project is licensed for educational use.
